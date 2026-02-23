@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+}
+
+
+header {
+  background-color: indianred;
+  height: 55px;
+  display: flex;
+  justify-content: center;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+nav > img {
+  width: 25px;
+}
+
+nav > span {
+  padding: 5px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 300;
+}
+
+
+article.journal-entry {
+  display: flex;
+  padding: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+
+.main-image-container {
+  width: 125px;
+  height: 168px;
+  overflow: hidden;
+  border-radius: 5px;
+  flex-shrink: 0;
+  margin-right: 19px;
+}
+
+.main-image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+
+article.journal-entry > div {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.location-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.location-icon {
+  width: 14px;
+  margin-right: 4px;
+}
+
+.location-name {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  margin-right: 10px;
+}
+
+.google-maps-link {
+  font-size: 0.75rem;
+  color: #918E9B;
+}
+
+
+article.journal-entry h2 {
+  margin: 5px 0;
+  font-size: 1.5rem;
+}
+
+
+.entry-date {
+  font-weight: bold;
+  font-size: 0.75rem;
+  margin-bottom: 8px;
+}
+
+
+article.journal-entry p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
